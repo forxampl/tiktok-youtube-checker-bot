@@ -1,0 +1,5 @@
+.env
+tokens.json
+users.json
+__pycache__/
+*.pyc
